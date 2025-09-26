@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Екатерина Сундикова — брокер Whitewill</title>
+  <meta name="description" content="Профессиональный брокер по коммерческой недвижимости в Москве. Подбор и покупка объектов. Партнёрская программа." />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Екатерина Сундикова — брокер Whitewill" />
+  <meta property="og:description" content="Подбор и покупка коммерческой недвижимости в Москве. Сотрудничество и партнёрские программы." />
+  <meta property="og:image" content="images/hero_photo.webp" />
+  <meta property="og:url" content="https://example.com/" />
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Екатерина Сундикова — брокер Whitewill" />
+  <meta name="twitter:description" content="Коммерческая недвижимость в Москве: подбор, сопровождение, партнёрство." />
+  <meta name="twitter:image" content="images/hero_photo.webp" />
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet">
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="styles.css" />
+
+  <!-- Favicon -->
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+
+  <!-- Schema.org JSON-LD -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Екатерина Сундикова",
+    "jobTitle": "Брокер по коммерческой недвижимости",
+    "image": "images/hero_photo.webp",
+    "worksFor": {
+      "@type": "Organization",
+      "name": "Whitewill"
+    },
+    "url": "https://example.com/",
+    "sameAs": [
+      "https://t.me/USER",
+      "https://wa.me/7XXXXXXXXXX"
+    ]
+  }
+  </script>
+</head>
+<body>
+<header class="site-header">
+  <div class="container">
+    <a class="brand" href="#">
+      <span class="brand__title">Whitewill • Коммерческая</span>
+    </a>
+    <nav class="nav">
+      <a href="#partners" class="nav__link">Партнёрам</a>
+      <a href="#contact" class="btn btn--ghost">Связаться</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero" id="home">
+    <div class="container hero__grid">
+      <div class="hero__media">
+        <img src="images/hero_photo.webp" alt="Екатерина Сундикова — брокер по коммерческой недвижимости в Москве" width="800" height="800" />
+      </div>
+      <div class="hero__content">
+        <h1>Екатерина Сундикова</h1>
+        <p class="subtitle">Партнёр компании Whitewill, профессиональный брокер по коммерческой недвижимости в Москве</p>
+        <div class="cta">
+          <a href="#contact" class="btn btn--primary">Подобрать объект</a>
+          <a href="#partners" class="btn btn--secondary">Стать партнёром</a>
+          <a href="vcard.vcf" class="link">Сохранить в контакты</a>
+        </div>
+        <ul class="bullets">
+          <li>Связь в 1 клик</li>
+          <li>Доступ к топ-лотам</li>
+          <li>Полное сопровождение сделки</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="trust">
+    <div class="container trust__grid">
+      <div class="trust__card">
+        <h3>Почему Whitewill</h3>
+        <p>Экспертность в элитной и коммерческой недвижимости, цифровая воронка и прозрачные процессы.</p>
+      </div>
+      <div class="trust__card">
+        <h3>Коммерция Москва</h3>
+        <p>Подбор офисов, стрит-ритейла, апартаментов под доход и готового арендного бизнеса.</p>
+      </div>
+      <div class="trust__card">
+        <h3>Сроки и сервис</h3>
+        <p>Фильтрация предложений, переговоры, проверка, безопасные расчёты и закрывающие документы.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="partners" id="partners">
+    <div class="container">
+      <h2>Партнёрам</h2>
+      <p class="lead">Вознаграждение от 30% от нашей комиссии за покупателя/арендатора и 10% за собственника/арендодателя.</p>
+      <div class="partner-cta">
+        <a href="#contact" class="btn btn--primary">Стать партнёром</a>
+      </div>
+      <ul class="bullets">
+        <li>Учёт заявок и статус каждой сделки в CRM</li>
+        <li>Быстрые выплаты и прозрачные условия</li>
+        <li>Поддержка на всех этапах</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <div class="container">
+      <h2>Связаться в 1 клик</h2>
+      <form class="form" method="post" action="/lead">
+        <div class="form__row">
+          <input type="tel" name="phone" placeholder="+7 (___) ___-__-__" required inputmode="tel">
+          <select name="goal" required>
+            <option value="">Цель обращения</option>
+            <option>Покупка</option>
+            <option>Аренда</option>
+            <option>Партнёрство</option>
+          </select>
+        </div>
+        <div class="form__row">
+          <input type="text" name="name" placeholder="Имя">
+          <input type="email" name="email" placeholder="Email">
+        </div>
+        <input type="hidden" name="utm_source" value="">
+        <input type="hidden" name="utm_campaign" value="">
+        <button class="btn btn--primary" type="submit">Подобрать объект</button>
+        <p class="form__note">Отправляя форму, соглашаетесь с политикой конфиденциальности.</p>
+      </form>
+      <div class="contact__quick">
+        <a class="btn btn--whatsapp" href="https://wa.me/7XXXXXXXXXX" target="_blank" rel="noopener">WhatsApp</a>
+        <a class="btn btn--telegram" href="https://t.me/USER" target="_blank" rel="noopener">Telegram</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer__grid">
+    <div class="legal">
+      <p>© 2025 Екатерина Сундикова. Все права защищены.</p>
+      <a href="/privacy.html" class="link">Политика конфиденциальности</a>
+    </div>
+    <div class="note">
+      <p>Использована вдохновлённая синяя палитра; не используется чужая символика и товарные знаки.</p>
+    </div>
+  </div>
+</footer>
+
+<script src="main.js" defer></script>
+</body>
+</html>
